@@ -1,0 +1,148 @@
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+/* Track */
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+
+/* Handle */
+::-webkit-scrollbar-thumb {
+  background: rgba(79, 111, 206, 0.651);
+}
+
+/* Handle on hover */
+::-webkit-scrollbar-thumb:hover {
+  background: #4f6fce;
+}
+
+.aboutTitle {
+  font: 1.5rem "Poppins", sans-serif;
+  text-align: center;
+  font-weight: 800;
+}
+
+#aboutImg {
+  width: 100%;
+  height: 60vw;
+  display: block;
+  margin: 170px auto 0px auto;
+  max-height: 445px;
+  -o-object-fit: cover;
+     object-fit: cover;
+}
+
+#aboutDescriptionCon {
+  width: 90%;
+  max-width: 872px;
+  margin: 20px auto 0px auto;
+  font: 1rem "Poppins", sans-serif;
+}
+
+#whyToChooseUsCon {
+  width: 90%;
+  margin: auto;
+  display: -ms-grid;
+  display: grid;
+  -ms-grid-columns: (1fr)[1];
+      grid-template-columns: repeat(1, 1fr);
+  margin-top: 30px;
+  row-gap: 20px;
+  padding: 30px 0px;
+}
+
+#whyToChooseUsCon .whyToChooseUsHolder {
+  width: 250px;
+  margin: auto;
+}
+
+#whyToChooseUsCon .whyToChooseUsHolder h3 {
+  text-align: center;
+  font-family: "Poppins", sans-serif;
+  color: #4f6fce;
+  margin-bottom: 10px;
+}
+
+#whyToChooseUsCon .whyToChooseUsHolder p {
+  font: 1rem "Poppins", sans-serif;
+  text-align: center;
+}
+
+#ourValuesCon {
+  width: 90%;
+  max-width: 972px;
+  margin: 30px auto;
+  display: -ms-grid;
+  display: grid;
+  -ms-grid-columns: (1fr)[1];
+      grid-template-columns: repeat(1, 1fr);
+  grid-auto-rows: 1fr;
+  -webkit-column-gap: 20px;
+          column-gap: 20px;
+  row-gap: 30px;
+}
+
+#ourValuesCon .value {
+  width: 90%;
+  margin: auto;
+  max-width: 562px;
+}
+
+#ourValuesCon .value span {
+  display: block;
+  text-align: center;
+  font-size: 5rem;
+  color: black;
+}
+
+#ourValuesCon .value h2 {
+  text-align: center;
+  font: 1.4rem "Poppins", sans-serif;
+  font-weight: 700;
+  color: #4f6fce;
+}
+
+#ourValuesCon .value .valueDescCon {
+  text-align: center;
+  font-family: "Poppins", sans-serif;
+}
+
+#askForDevisCon {
+  position: fixed;
+  bottom: 10px;
+  right: 10px;
+  height: 90px;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: end;
+      -ms-flex-align: end;
+          align-items: flex-end;
+  z-index: 5;
+  -webkit-transition: 500ms;
+  transition: 500ms;
+}
+
+#askForDevisCon #changeDevisPositionBtn {
+  border: none;
+  background: none;
+  position: absolute;
+  top: 5px;
+  right: 5px;
+}
+
+#askForDevisCon #changeDevisPositionBtn span {
+  color: #8a8a8a;
+}
+
+#demandeDevis {
+  padding: 5px 20px;
+  border-radius: 5px;
+  background: none;
+  border: none;
+  background-color: #9abd1f;
+  color: white;
+  font: 1rem "Poppins", sans-serif;
+}
+/*# sourceMappingURL=about.css.map */

@@ -1,0 +1,32 @@
+@media screen and (min-width: 1064px) {
+  #postsListContainer .postHolder {
+    max-width: 750px;
+    margin: auto;
+   
+  }
+
+  #sidePostsCon {
+    display: block;
+  }
+}
+
+@media screen and (min-width: 1163px) {
+  #postsListContainer .postHolder {
+    max-width: 850px;
+    margin: auto;
+    
+  }
+}
+
+@media screen and (min-width: 1283px) {
+  #postsListContainer .postHolder {
+    max-width: 950px;
+    margin: auto;
+    
+  }
+
+  #sidePostsCon {
+    right: 20px;
+    width: 350px;
+  }
+}

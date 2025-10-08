@@ -1,0 +1,102 @@
+* {
+  padding: 0;
+  margin: 0;
+}
+
+#particuliersImageHeader {
+  width: 100%;
+  height: 350px;
+  margin-top: 140px;
+  background-image: url("../../images/particuliers/service9.webp");
+  background-size: cover;
+  background-position: center;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  -webkit-box-pack: center;
+      -ms-flex-pack: center;
+          justify-content: center;
+  position: relative;
+}
+
+#particuliersImageHeader .shadow {
+  width: 100%;
+  height: 100%;
+  background-color: black;
+  position: absolute;
+  opacity: 0.5;
+}
+
+#particuliersImageHeader h1 {
+  color: white;
+  z-index: 4;
+  font-family: "Poppins", sans-serif;
+}
+
+.cleaningFor {
+  text-align: center;
+  font-family: "Poppins", sans-serif;
+  margin-top: 30px;
+  color: #4f6fce;
+}
+
+.companyName {
+  margin-top: 30px;
+  text-align: center;
+  font-family: "Poppins", sans-serif;
+  color: #4f6fce;
+}
+
+.descCon {
+  width: 100%;
+}
+
+.descCon p {
+  text-align: center;
+  padding: 30px 0px;
+  width: 90%;
+  font-family: "Poppins", sans-serif;
+  margin: auto;
+}
+
+#askForDevisCon {
+  position: fixed;
+  bottom: 10px;
+  right: 10px;
+  height: 90px;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: end;
+      -ms-flex-align: end;
+          align-items: flex-end;
+  z-index: 5;
+  -webkit-transition: 500ms;
+  transition: 500ms;
+}
+
+#askForDevisCon #changeDevisPositionBtn {
+  border: none;
+  background: none;
+  position: absolute;
+  top: 5px;
+  right: 5px;
+}
+
+#askForDevisCon #changeDevisPositionBtn span {
+  color: #8a8a8a;
+}
+
+#demandeDevis {
+  padding: 5px 20px;
+  border-radius: 5px;
+  background: none;
+  border: none;
+  background-color: #9abd1f;
+  color: white;
+  font: 1rem "Poppins", sans-serif;
+}
+/*# sourceMappingURL=particuliers.css.map */

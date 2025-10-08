@@ -1,0 +1,138 @@
+#footerSec {
+  background-color: #001b5b;
+  margin-top: 60px;
+}
+
+#footerSec #footHolder {
+  display: -ms-grid;
+  display: grid;
+  -ms-grid-columns: (1fr)[1];
+      grid-template-columns: repeat(1, 1fr);
+  padding: 50px 20px 50px 20px;
+  max-width: 1170px;
+  margin: auto;
+}
+
+#footerSec #footHolder #logoAndDescCon {
+  width: 100%;
+}
+
+#footerSec #footHolder #logoAndDescCon img {
+  display: block;
+  width: 110px;
+  height: 110px;
+}
+
+#footerSec #footHolder #logoAndDescCon #descCon {
+  width: 100%;
+  color: white;
+  font-display: swap;
+  font-size: 14px;
+  font-family: "Poppins", "sans-serif";
+  font-weight: 400;
+  word-break: break-all;
+  margin-top: 10px;
+}
+
+#footerSec #footHolder #logoAndDescCon #socialMediaIconsCon {
+  margin-top: 20px;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -ms-flex-wrap: wrap;
+      flex-wrap: wrap;
+  row-gap: 10px;
+}
+
+#footerSec #footHolder #logoAndDescCon #socialMediaIconsCon .socialMediaIcon {
+  width: 30px;
+  height: 30px;
+  background-color: white;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  -webkit-box-pack: center;
+      -ms-flex-pack: center;
+          justify-content: center;
+  color: #4f6fce;
+  margin-right: 15px;
+  font-size: 20px;
+}
+
+#footerSec #footHolder #contactInfoCon {
+  padding-top: 20px;
+}
+
+#footerSec #footHolder #contactInfoCon #contactTitle {
+  color: white;
+  font-display: swap;
+  font: 1.5rem "Poppins", sans-serif;
+  font-weight: 600;
+}
+
+#footerSec #footHolder #contactInfoCon .contactInfo {
+  padding: 10px 0px;
+  font: 14px "Poppins", sans-serif;
+  color: white;
+  border-top: 1px solid #9bbe3d;
+}
+
+#footerSec #footHolder #contactInfoCon a {
+  color: white;
+  font: 14px "Poppins", sans-serif;
+}
+
+#footerSec #footHolder #ourServicesCon {
+  padding-top: 20px;
+}
+
+#footerSec #footHolder #ourServicesCon #ourServicesTitle {
+  color: white;
+  font-display: swap;
+  font: 1.5rem "Poppins", sans-serif;
+  font-weight: 600;
+  display: block;
+}
+
+#footerSec #footHolder #ourServicesCon #servicesCon {
+  padding-top: 20px;
+}
+
+#footerSec #footHolder #ourServicesCon #servicesCon ul {
+  list-style: none;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-column-gap: 10px;
+          column-gap: 10px;
+  -ms-flex-wrap: wrap;
+      flex-wrap: wrap;
+  row-gap: 10px;
+}
+
+#footerSec #footHolder #ourServicesCon #servicesCon ul li {
+  border: 1px solid #a0a0a0;
+  padding: 5px 10px;
+  -webkit-transition: 300ms;
+  transition: 300ms;
+}
+
+#footerSec #footHolder #ourServicesCon #servicesCon ul li a {
+  color: #a0a0a0;
+  font: 14px "Poppins", sans-serif;
+  text-decoration: none;
+  -webkit-transition: 300ms;
+  transition: 300ms;
+}
+
+#footerSec #footHolder #ourServicesCon #servicesCon ul li:hover {
+  background-color: #4f6fce;
+}
+
+#footerSec #footHolder #ourServicesCon #servicesCon ul li:hover > a {
+  color: white;
+}
+/*# sourceMappingURL=footer2.css.map */
